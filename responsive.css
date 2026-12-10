@@ -66,6 +66,13 @@
     /* padding-top: 100px; */
   }
 
+  .floating-new-version {
+    right: 16px;
+    bottom: 16px;
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+
   .image .imagecover {
     width: 0vw;
     height: 0vw;
