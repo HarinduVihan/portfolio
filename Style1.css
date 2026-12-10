@@ -66,6 +66,54 @@ html {
   display: none;
 }
 
+/* Floating new version button */
+.floating-new-version {
+  position: fixed;
+  right: 80px;
+  bottom: 80px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: rgba(20, 0, 0, 0.88);
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.3px;
+  border: 1px solid rgba(255, 0, 0, 0.75);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.45),
+    0 0 0 1px rgba(255, 0, 0, 0.2) inset;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.floating-new-version:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 0, 0, 0.18);
+  box-shadow:
+    0 14px 34px rgba(0, 0, 0, 0.55),
+    0 0 18px rgba(255, 0, 0, 0.25);
+  color: #ffffff;
+}
+
+.floating-new-version__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff1a1a;
+  box-shadow: 0 0 0 4px rgba(255, 0, 0, 0.15);
+  flex: 0 0 auto;
+  padding: 0;
+  margin: 0;
+}
+
 .custom-h1 {
   color: #fdfdfd;
   font-weight: bold;
